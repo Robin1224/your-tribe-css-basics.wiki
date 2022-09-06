@@ -9,8 +9,7 @@ Ik heb de class selector gebruikt om de verschillende elementen in mijn visiteka
 ### id selector
 Ik heb ook de id selector gebruikt om bepaalde elementen te selecteren wanneer ze bij dezelfde class behoorden.
 
-
-
+***
 
 # Properties:
 
